@@ -2,7 +2,10 @@
 
 ***
 
-## git 명령어
+## git 
 
-* [[저장소 생성]]
-* [[버전만들기]] 
+* [[git명령어]]
+
+## making html
+
+* [[basic grammar]]
