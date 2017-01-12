@@ -27,7 +27,7 @@ html에서 들여쓰기는 종속관계를 나타내준다.
 <dl_definition list, 정의를 내릴 경우> 
  반드시 <dt_difinition title>과 <dd_definition define>을 포함한다. 
 
-<pre><code><dl>
+```<pre><code><dl>
     <dt>라떼</dt>
     <dd>커피에 우유를 넣은 차</dd>
     <dd>커피에 우유를 넣은 차</dd>
@@ -45,4 +45,5 @@ html에서 들여쓰기는 종속관계를 나타내준다.
     <dd>커피에 우유를 넣은 차</dd>
   </dl>
 </code></pre>
+```
 
