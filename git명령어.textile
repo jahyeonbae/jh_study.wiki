@@ -10,7 +10,9 @@ git log                 파일의 history에 대래 보여줘라
 clear                   위에 내용을 창에서 삭제하라 
 git push                github에 저장하라 
 git pull                github에 있는 자료를 가져와라 
-git clone 주소          주소에 있는 사항을 복제하라 
+git clone 주소          주소에 있는 사항을 복제하라
+git branch              현재의 branch 상황을 확인 
+git checkout branch/태그명 태그명을 변경 
 
 
  
