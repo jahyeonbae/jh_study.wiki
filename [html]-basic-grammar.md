@@ -16,17 +16,18 @@ body 보여지는 부분
 줄 바꾸기
 
 p태그와 br태그의 차이는 의미적인 grouping의 차이임. 
-<p>는 전체적인 group라면 <br>은 group이라는 개념이 없음 
+p태그는 전체적인 group라면 <br>은 group이라는 개념이 없음 
 
 
-**```<list>```요소 **
-```<ul_unorder list, 메뉴>```
- ```<li_list item>```라는 구성요소를 가진다
- rule: ul과 li 사이에는 어떤 태그도 들어갈 수가 없다. 
+**list요소 **
+**ul(unorder list, 메뉴) 태그**
+  - li(list item) 태그 라는 구성요소를 가진다
+  - rule: ul과 li 사이에는 어떤 태그도 들어갈 수가 없다. 
 
-ol_order list, 실시간 검색어, 라면 끓이는 방법>
-<dl_definition list, 정의를 내릴 경우> 
-반드시 <dt_difinition title>과 <dd_definition define>을 포함한다. 
+** ol(order list, 실시간 검색어, 라면 끓이는 방법) 태그**
+  - li(list item) 태그 라는 구성요소를 가진다 
+** dl(definition list, 정의를 내릴 경우) 태그 **
+  - 반드시 <dt_difinition title>과 <dd_definition define>을 포함한다. 
 
 ```<pre><code><dl>
     <dt>라떼</dt>
