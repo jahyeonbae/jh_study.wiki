@@ -27,7 +27,7 @@ p태그는 전체적인 group라면 <br>은 group이라는 개념이 없음
 ** ol(order list, 실시간 검색어, 라면 끓이는 방법) 태그**
   - li(list item) 태그 라는 구성요소를 가진다 
 ** dl(definition list, 정의를 내릴 경우) 태그 **
-  - 반드시 <dt_difinition title>과 <dd_definition define>을 포함한다. 
+  - 반드시 dt_difinition title 과 dd_definition define을 포함한다. 
 
 ```<pre><code><dl>
     <dt>라떼</dt>
