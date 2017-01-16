@@ -28,7 +28,7 @@ fieldset 요소가 form요소 밖에 있더라도 둘 사이의 관계를 유지
    </fieldset>```
  
 
-### **legend 요소 **
+###**legend 요소 **
 fieldset요소의 제목을 표시한다. fieldset요소를 이용하여 여러 개의 컨트롤을 묶었으면 이 묶음이 어떤 성격 또는 용도인지 
 알려줄 필요가 있으며 이때 legend요소를 사용한다. 
 
