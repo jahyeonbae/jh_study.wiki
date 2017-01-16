@@ -59,7 +59,7 @@
 
 11) textarea : text가 한 줄 이라면 textarea는 여러줄을 작성(default 상태에서는 용량제한이 없음)
                maxlength라는 속성값으로 글자 수 제한이 가능 
-```<textarea> </textarea>
+```<textarea> </textarea>```
 
 12) select : 이메일을 작성할 때 @이하 선택할 때나 전화번호 앞자리를 선택할 때 주로 사용한다. 
  
