@@ -9,21 +9,21 @@ CSS표준의 공동 책임자인 W3C는 명확하고 표상적인 마크업을 �
 <head>와 </head> 사이의 문자는 웹 브라우저의 페이지 제목을 정의하는데 사용된다. 
 
 html 태그의 종류
-[layout]
+(layout)
 
 <br> 줄바꾸기
 
 <p> 단락바꾸기(한줄 떨어짐)
 
-<list> 3가지 종류
- 1. <ul_unorder list>
+list 3가지 종류
+ 1. ul_unorder list
       <li></li>
     </ul>
 ****cf> ul과 li 사이에는 어떤 태그도 들어갈 수 없다. 
- 2. <ol_order list>
+ 2. ol_order list
       <li></li>
     </ol>
- 3. <dl_definition list>
+ 3. dl_definition list
       <dt_definition title></dt>
       <dd_definition define></dd>
 cf) dl은 반드시 dt와 dd를 갖는다. 
