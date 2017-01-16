@@ -4,6 +4,7 @@
 2) method 속성을 갖는다.: get(모든 정보가 공개) or post(정보 보안)으로 입력 
 
 ```<form action="http://www.example.com/form.html/" method="post">```
+
 3) name: 스트립트에서 폼을 참조할 때 필요하다. 
 
 **fieldset 요소** 
@@ -23,6 +24,7 @@ fieldset 요소가 form요소 밖에 있더라도 둘 사이의 관계를 유지
     <legend> 법인등록 </legend>
    </fieldset>```
  
+
 **legend 요소 **
 fieldset요소의 제목을 표시한다. fieldset요소를 이용하여 여러 개의 컨트롤을 묶었으면 이 묶음이 어떤 성격 또는 용도인지 
 알려줄 필요가 있으며 이때 legend요소를 사용한다. 
